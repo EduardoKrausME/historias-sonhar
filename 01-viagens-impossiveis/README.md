@@ -7,3 +7,5 @@ Três viagens para lugares que não aparecem nos mapas comuns. A curiosidade con
 3. [O balão das sete montanhas](03-o-balao-das-sete-montanhas.md) — 6–8 min. Uma travessia de balão sobre pomares, rios e aldeias, com uma aterrissagem acolhedora.
 
 [Começar a leitura →](01-o-trem-que-viajava-pelas-nuvens.md) · [Biblioteca](../README.md)
+
+[Próxima coleção — Vilarejos encantados →](../02-vilarejos-encantados/README.md)

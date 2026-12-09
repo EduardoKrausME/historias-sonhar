@@ -96,4 +96,4 @@ O vento mexeu levemente as folhas das nogueiras. Miguel acomodou-se entre os len
 
 ---
 
-[← História anterior](02-a-ilha-que-aparecia-ao-entardecer.md) · [Índice da coleção](README.md) · [Voltar à biblioteca →](../README.md)
+[← História anterior](02-a-ilha-que-aparecia-ao-entardecer.md) · [Índice da coleção](README.md) · [Próxima coleção →](../02-vilarejos-encantados/README.md) · [Biblioteca](../README.md)

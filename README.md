@@ -9,7 +9,7 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 | Grupo | Tema | Situação |
 | --- | --- | --- |
 | 01 | [Viagens impossíveis](01-viagens-impossiveis/README.md) | 3 contos disponíveis |
-| 02 | Vilarejos encantados | Planejado |
+| 02 | [Vilarejos encantados](02-vilarejos-encantados/README.md) | 5 contos disponíveis |
 | 03 | Natureza e pequenos refúgios | Planejado |
 | 04 | Estrelas e outros mundos | Planejado |
 | 05 | Mistérios sem medo | Planejado |
@@ -22,6 +22,12 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 - [O trem que viajava pelas nuvens](01-viagens-impossiveis/01-o-trem-que-viajava-pelas-nuvens.md) — 6–8 min
 - [A ilha que aparecia ao entardecer](01-viagens-impossiveis/02-a-ilha-que-aparecia-ao-entardecer.md) — 6–8 min
 - [O balão das sete montanhas](01-viagens-impossiveis/03-o-balao-das-sete-montanhas.md) — 6–8 min
+
+- [A cidade onde ninguém precisava de relógios](02-vilarejos-encantados/01-a-cidade-onde-ninguem-precisava-de-relogios.md) — 17–22 min
+- [A padaria que assava lembranças felizes](02-vilarejos-encantados/02-a-padaria-que-assava-lembrancas-felizes.md) — 17–22 min
+- [O vilarejo das janelas coloridas](02-vilarejos-encantados/03-o-vilarejo-das-janelas-coloridas.md) — 16–21 min
+- [A biblioteca que abria somente ao luar](02-vilarejos-encantados/04-a-biblioteca-que-abria-somente-ao-luar.md) — 16–22 min
+- [O carteiro que entregava pequenos milagres](02-vilarejos-encantados/05-o-carteiro-que-entregava-pequenos-milagres.md) — 17–22 min
 
 ## Como ler
 
