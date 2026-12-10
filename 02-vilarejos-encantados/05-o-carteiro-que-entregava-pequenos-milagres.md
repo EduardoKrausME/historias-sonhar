@@ -208,4 +208,4 @@ A imagem permaneceu por algum tempo, até se misturar às sombras das folhas e a
 
 ---
 
-[← História anterior](04-a-biblioteca-que-abria-somente-ao-luar.md) · [Índice da coleção](README.md) · [Voltar à biblioteca →](../README.md)
+[← História anterior](04-a-biblioteca-que-abria-somente-ao-luar.md) · [Índice da coleção](README.md) · [Próxima coleção →](../03-natureza-e-pequenos-refugios/README.md) · [Biblioteca](../README.md)

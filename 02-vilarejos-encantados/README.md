@@ -9,3 +9,5 @@ Cinco contos independentes sobre lugares acolhedores, costumes curiosos e encont
 5. [O carteiro que entregava pequenos milagres](05-o-carteiro-que-entregava-pequenos-milagres.md) — 17–22 min. Uma fotógrafa acompanha um carteiro que aproxima moradores por meio de pequenos gestos de generosidade.
 
 [← Coleção anterior](../01-viagens-impossiveis/README.md) · [Começar a leitura →](01-a-cidade-onde-ninguem-precisava-de-relogios.md) · [Biblioteca](../README.md)
+
+[Próxima coleção — Natureza e pequenos refúgios →](../03-natureza-e-pequenos-refugios/README.md)

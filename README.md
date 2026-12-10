@@ -10,7 +10,7 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 | --- | --- | --- |
 | 01 | [Viagens impossíveis](01-viagens-impossiveis/README.md) | 3 contos disponíveis |
 | 02 | [Vilarejos encantados](02-vilarejos-encantados/README.md) | 5 contos disponíveis |
-| 03 | Natureza e pequenos refúgios | Planejado |
+| 03 | [Natureza e pequenos refúgios](03-natureza-e-pequenos-refugios/README.md) | 5 contos disponíveis |
 | 04 | Estrelas e outros mundos | Planejado |
 | 05 | Mistérios sem medo | Planejado |
 | 06 | O mar e suas maravilhas | Planejado |
@@ -28,6 +28,12 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 - [O vilarejo das janelas coloridas](02-vilarejos-encantados/03-o-vilarejo-das-janelas-coloridas.md) — 16–21 min
 - [A biblioteca que abria somente ao luar](02-vilarejos-encantados/04-a-biblioteca-que-abria-somente-ao-luar.md) — 16–22 min
 - [O carteiro que entregava pequenos milagres](02-vilarejos-encantados/05-o-carteiro-que-entregava-pequenos-milagres.md) — 17–22 min
+
+- [A cabana no vale das cachoeiras](03-natureza-e-pequenos-refugios/01-a-cabana-no-vale-das-cachoeiras.md) — 22–29 min
+- [O jardim secreto entre as montanhas](03-natureza-e-pequenos-refugios/02-o-jardim-secreto-entre-as-montanhas.md) — 22–29 min
+- [A pequena casa no meio das lavandas](03-natureza-e-pequenos-refugios/03-a-pequena-casa-no-meio-das-lavandas.md) — 24–32 min
+- [O guardião da floresta das árvores gigantes](03-natureza-e-pequenos-refugios/04-o-guardiao-da-floresta-das-arvores-gigantes.md) — 22–29 min
+- [O lago onde as estrelas vinham descansar](03-natureza-e-pequenos-refugios/05-o-lago-onde-as-estrelas-vinham-descansar.md) — 24–31 min
 
 ## Como ler
 
