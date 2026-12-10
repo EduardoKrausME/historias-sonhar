@@ -1,0 +1,31 @@
+plugins { id 'com.android.application' }
+
+def libraryAssets = layout.buildDirectory.dir('generated/library')
+def repoRoot = rootProject.projectDir.parentFile
+
+android {
+    namespace 'com.eduardokraus.historiasparasonhar'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.eduardokraus.historiasparasonhar'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDir(libraryAssets)
+}
+
+tasks.register('generateLibrary', Exec) {
+    inputs.files(fileTree(repoRoot) { include '0[1-9]-*/**/*.md' })
+    inputs.file(rootProject.file('scripts/build_library.py'))
+    outputs.dir(libraryAssets)
+    commandLine(System.getProperty('os.name').toLowerCase().contains('windows') ? 'python' : 'python3',
+        rootProject.file('scripts/build_library.py').absolutePath,
+        repoRoot.absolutePath, libraryAssets.get().asFile.absolutePath)
+}
+tasks.named('preBuild').configure { dependsOn 'generateLibrary' }

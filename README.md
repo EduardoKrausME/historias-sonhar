@@ -4,6 +4,10 @@ Uma biblioteca de contos originais em português para ler antes de dormir. Avent
 
 As histórias são independentes, escritas para leitores adultos e podem ser lidas em qualquer ordem. A duração é estimada a partir de uma leitura tranquila de 120 a 160 palavras por minuto; cada conto fica abaixo de 40 minutos. Não é necessário terminar a leitura antes de dormir.
 
+## Aplicativo Android
+
+[Leitor Android — instalação e código-fonte](android/README.md). Os contos são convertidos em texto formatado e incorporados ao aplicativo para leitura offline, com modo noturno e ajuste de fonte.
+
 ## Coleções
 
 | Grupo | Tema | Situação |
