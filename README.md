@@ -14,7 +14,7 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 | 04 | [Estrelas e outros mundos](04-estrelas-e-outros-mundos/README.md) | 5 contos disponíveis |
 | 05 | [Mistérios sem medo](05-misterios-sem-medo/README.md) | 5 contos disponíveis |
 | 06 | [O mar e suas maravilhas](06-o-mar-e-suas-maravilhas/README.md) | 5 contos disponíveis |
-| 07 | Oficinas de coisas extraordinárias | Planejado |
+| 07 | [Oficinas de coisas extraordinárias](07-oficinas-de-coisas-extraordinarias/README.md) | 5 contos disponíveis |
 | 08 | Encontros e pequenas felicidades | Planejado |
 
 ## Histórias disponíveis
@@ -52,6 +52,12 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 - [O faroleiro da ilha das águas luminosas](06-o-mar-e-suas-maravilhas/03-o-faroleiro-da-ilha-das-aguas-luminosas.md) — 23–31 min
 - [A viagem no submarino de vidro](06-o-mar-e-suas-maravilhas/04-a-viagem-no-submarino-de-vidro.md) — 21–27 min
 - [O arquipélago das baleias cantoras](06-o-mar-e-suas-maravilhas/05-o-arquipelago-das-baleias-cantoras.md) — 24–32 min
+
+- [O relojoeiro que fabricava tardes infinitas](07-oficinas-de-coisas-extraordinarias/01-o-relojoeiro-que-fabricava-tardes-infinitas.md) — 22–29 min
+- [A oficina onde se costuravam nuvens](07-oficinas-de-coisas-extraordinarias/02-a-oficina-onde-se-costuravam-nuvens.md) — 22–29 min
+- [O carpinteiro que construía casas para os sonhos](07-oficinas-de-coisas-extraordinarias/03-o-carpinteiro-que-construia-casas-para-os-sonhos.md) — 21–27 min
+- [A fábrica de perfumes de lugares imaginários](07-oficinas-de-coisas-extraordinarias/04-a-fabrica-de-perfumes-de-lugares-imaginarios.md) — 23–31 min
+- [O inventor de máquinas que realizavam pequenos encantamentos](07-oficinas-de-coisas-extraordinarias/05-o-inventor-de-maquinas-que-realizavam-pequenos-encantamentos.md) — 21–28 min
 
 ## Como ler
 

@@ -9,3 +9,5 @@ Cinco contos originais e independentes para adultos, com travessias marítimas, 
 5. [O arquipélago das baleias cantoras](05-o-arquipelago-das-baleias-cantoras.md) — 24–32 min. Uma regente reúne as contribuições de quatro ilhas para uma composição inspirada nos sons distantes das baleias.
 
 [← Coleção anterior](../05-misterios-sem-medo/README.md) · [Começar a leitura →](01-o-navio-que-navegava-sobre-um-mar-de-estrelas.md) · [Biblioteca](../README.md)
+
+[Próxima coleção — Oficinas de coisas extraordinárias →](../07-oficinas-de-coisas-extraordinarias/README.md)

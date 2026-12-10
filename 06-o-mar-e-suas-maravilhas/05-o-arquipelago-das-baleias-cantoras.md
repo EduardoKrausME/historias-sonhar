@@ -508,4 +508,4 @@ Ela se acomodou entre os lençóis, enquanto o mar imaginário continuava seu mo
 
 ---
 
-[← História anterior](04-a-viagem-no-submarino-de-vidro.md) · [Índice da coleção](README.md) · [Voltar à biblioteca →](../README.md)
+[← História anterior](04-a-viagem-no-submarino-de-vidro.md) · [Índice da coleção](README.md) · [Próxima coleção →](../07-oficinas-de-coisas-extraordinarias/README.md) · [Biblioteca](../README.md)
