@@ -15,7 +15,7 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 | 05 | [Mistérios sem medo](05-misterios-sem-medo/README.md) | 5 contos disponíveis |
 | 06 | [O mar e suas maravilhas](06-o-mar-e-suas-maravilhas/README.md) | 5 contos disponíveis |
 | 07 | [Oficinas de coisas extraordinárias](07-oficinas-de-coisas-extraordinarias/README.md) | 5 contos disponíveis |
-| 08 | Encontros e pequenas felicidades | Planejado |
+| 08 | [Encontros e pequenas felicidades](08-encontros-e-pequenas-felicidades/README.md) | 5 contos disponíveis |
 
 ## Histórias disponíveis
 
@@ -58,6 +58,12 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 - [O carpinteiro que construía casas para os sonhos](07-oficinas-de-coisas-extraordinarias/03-o-carpinteiro-que-construia-casas-para-os-sonhos.md) — 21–27 min
 - [A fábrica de perfumes de lugares imaginários](07-oficinas-de-coisas-extraordinarias/04-a-fabrica-de-perfumes-de-lugares-imaginarios.md) — 23–31 min
 - [O inventor de máquinas que realizavam pequenos encantamentos](07-oficinas-de-coisas-extraordinarias/05-o-inventor-de-maquinas-que-realizavam-pequenos-encantamentos.md) — 21–28 min
+
+- [O café onde os desconhecidos se tornavam amigos](08-encontros-e-pequenas-felicidades/01-o-cafe-onde-os-desconhecidos-se-tornavam-amigos.md) — 22–29 min
+- [A senhora que colecionava pores do sol](08-encontros-e-pequenas-felicidades/02-a-senhora-que-colecionava-pores-do-sol.md) — 22–29 min
+- [O músico que encontrava melodias nas coisas simples](08-encontros-e-pequenas-felicidades/03-o-musico-que-encontrava-melodias-nas-coisas-simples.md) — 21–28 min
+- [A estação dos reencontros felizes](08-encontros-e-pequenas-felicidades/04-a-estacao-dos-reencontros-felizes.md) — 21–27 min
+- [A última hospedaria antes dos sonhos](08-encontros-e-pequenas-felicidades/05-a-ultima-hospedaria-antes-dos-sonhos.md) — 25–33 min
 
 ## Como ler
 

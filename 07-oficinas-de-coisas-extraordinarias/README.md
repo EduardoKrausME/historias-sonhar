@@ -9,3 +9,5 @@ Cinco contos originais e independentes para adultos, sobre artesãos, inventores
 5. [O inventor de máquinas que realizavam pequenos encantamentos](05-o-inventor-de-maquinas-que-realizavam-pequenos-encantamentos.md) — 21–28 min. Um inventor e sua irmã transformam os resultados inesperados de suas máquinas em pequenas alegrias compartilhadas.
 
 [← Coleção anterior](../06-o-mar-e-suas-maravilhas/README.md) · [Começar a leitura →](01-o-relojoeiro-que-fabricava-tardes-infinitas.md) · [Biblioteca](../README.md)
+
+[Próxima coleção — Encontros e pequenas felicidades →](../08-encontros-e-pequenas-felicidades/README.md)

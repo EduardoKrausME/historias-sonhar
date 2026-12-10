@@ -566,4 +566,4 @@ Amadeu fechou os olhos, enquanto a casa e o jardim encontravam juntos o silênci
 
 ---
 
-[← História anterior](04-a-fabrica-de-perfumes-de-lugares-imaginarios.md) · [Índice da coleção](README.md) · [Voltar à biblioteca →](../README.md)
+[← História anterior](04-a-fabrica-de-perfumes-de-lugares-imaginarios.md) · [Índice da coleção](README.md) · [Próxima coleção →](../08-encontros-e-pequenas-felicidades/README.md) · [Biblioteca](../README.md)
