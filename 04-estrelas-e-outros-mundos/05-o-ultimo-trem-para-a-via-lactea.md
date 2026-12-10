@@ -374,4 +374,4 @@ Por enquanto, ninguém precisava desembarcar. O trem conhecia o caminho, as estr
 
 ---
 
-[← História anterior](04-o-jardim-das-constelacoes-esquecidas.md) · [Índice da coleção](README.md) · [Voltar à biblioteca →](../README.md)
+[← História anterior](04-o-jardim-das-constelacoes-esquecidas.md) · [Índice da coleção](README.md) · [Próxima coleção →](../05-misterios-sem-medo/README.md) · [Biblioteca](../README.md)

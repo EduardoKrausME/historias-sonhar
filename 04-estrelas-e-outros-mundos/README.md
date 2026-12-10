@@ -9,3 +9,5 @@ Cinco contos originais e independentes para adultos, ambientados em um universo 
 5. [O último trem para a Via Láctea](05-o-ultimo-trem-para-a-via-lactea.md) — 23–31 min. Três passageiros viajam pelo céu imaginário e reúnem suas histórias num livro de bordo.
 
 [← Coleção anterior](../03-natureza-e-pequenos-refugios/README.md) · [Começar a leitura →](01-o-hotel-na-superficie-da-lua.md) · [Biblioteca](../README.md)
+
+[Próxima coleção — Mistérios sem medo →](../05-misterios-sem-medo/README.md)

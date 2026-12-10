@@ -12,7 +12,7 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 | 02 | [Vilarejos encantados](02-vilarejos-encantados/README.md) | 5 contos disponíveis |
 | 03 | [Natureza e pequenos refúgios](03-natureza-e-pequenos-refugios/README.md) | 5 contos disponíveis |
 | 04 | [Estrelas e outros mundos](04-estrelas-e-outros-mundos/README.md) | 5 contos disponíveis |
-| 05 | Mistérios sem medo | Planejado |
+| 05 | [Mistérios sem medo](05-misterios-sem-medo/README.md) | 5 contos disponíveis |
 | 06 | O mar e suas maravilhas | Planejado |
 | 07 | Oficinas de coisas extraordinárias | Planejado |
 | 08 | Encontros e pequenas felicidades | Planejado |
@@ -40,6 +40,12 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 - [O viajante que colecionava pequenos planetas](04-estrelas-e-outros-mundos/03-o-viajante-que-colecionava-pequenos-planetas.md) — 23–30 min
 - [O jardim das constelações esquecidas](04-estrelas-e-outros-mundos/04-o-jardim-das-constelacoes-esquecidas.md) — 23–30 min
 - [O último trem para a Via Láctea](04-estrelas-e-outros-mundos/05-o-ultimo-trem-para-a-via-lactea.md) — 23–31 min
+
+- [A livraria das portas secretas](05-misterios-sem-medo/01-a-livraria-das-portas-secretas.md) — 23–30 min
+- [O mapa que desenhava lugares desconhecidos](05-misterios-sem-medo/02-o-mapa-que-desenhava-lugares-desconhecidos.md) — 22–29 min
+- [O castelo dos mil quartos encantados](05-misterios-sem-medo/03-o-castelo-dos-mil-quartos-encantados.md) — 24–32 min
+- [A caixa de música que guardava paisagens](05-misterios-sem-medo/04-a-caixa-de-musica-que-guardava-paisagens.md) — 24–32 min
+- [A cidade que aparecia dentro dos espelhos](05-misterios-sem-medo/05-a-cidade-que-aparecia-dentro-dos-espelhos.md) — 27–36 min
 
 ## Como ler
 
