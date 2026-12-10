@@ -9,3 +9,5 @@ Cinco contos originais e independentes para adultos, com enigmas acolhedores, ob
 5. [A cidade que aparecia dentro dos espelhos](05-a-cidade-que-aparecia-dentro-dos-espelhos.md) — 27–36 min. Uma restauradora de molduras e seu amigo procuram a praça que nenhum espelho consegue mostrar.
 
 [← Coleção anterior](../04-estrelas-e-outros-mundos/README.md) · [Começar a leitura →](01-a-livraria-das-portas-secretas.md) · [Biblioteca](../README.md)
+
+[Próxima coleção — O mar e suas maravilhas →](../06-o-mar-e-suas-maravilhas/README.md)

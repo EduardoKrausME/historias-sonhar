@@ -518,4 +518,4 @@ A cidade estava inteira, o mistério estava resolvido, e todas as janelas podiam
 
 ---
 
-[← História anterior](04-a-caixa-de-musica-que-guardava-paisagens.md) · [Índice da coleção](README.md) · [Voltar à biblioteca →](../README.md)
+[← História anterior](04-a-caixa-de-musica-que-guardava-paisagens.md) · [Índice da coleção](README.md) · [Próxima coleção →](../06-o-mar-e-suas-maravilhas/README.md) · [Biblioteca](../README.md)

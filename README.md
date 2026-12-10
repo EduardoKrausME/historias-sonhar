@@ -13,7 +13,7 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 | 03 | [Natureza e pequenos refúgios](03-natureza-e-pequenos-refugios/README.md) | 5 contos disponíveis |
 | 04 | [Estrelas e outros mundos](04-estrelas-e-outros-mundos/README.md) | 5 contos disponíveis |
 | 05 | [Mistérios sem medo](05-misterios-sem-medo/README.md) | 5 contos disponíveis |
-| 06 | O mar e suas maravilhas | Planejado |
+| 06 | [O mar e suas maravilhas](06-o-mar-e-suas-maravilhas/README.md) | 5 contos disponíveis |
 | 07 | Oficinas de coisas extraordinárias | Planejado |
 | 08 | Encontros e pequenas felicidades | Planejado |
 
@@ -46,6 +46,12 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 - [O castelo dos mil quartos encantados](05-misterios-sem-medo/03-o-castelo-dos-mil-quartos-encantados.md) — 24–32 min
 - [A caixa de música que guardava paisagens](05-misterios-sem-medo/04-a-caixa-de-musica-que-guardava-paisagens.md) — 24–32 min
 - [A cidade que aparecia dentro dos espelhos](05-misterios-sem-medo/05-a-cidade-que-aparecia-dentro-dos-espelhos.md) — 27–36 min
+
+- [O navio que navegava sobre um mar de estrelas](06-o-mar-e-suas-maravilhas/01-o-navio-que-navegava-sobre-um-mar-de-estrelas.md) — 23–30 min
+- [A cidade de cristal no fundo do oceano](06-o-mar-e-suas-maravilhas/02-a-cidade-de-cristal-no-fundo-do-oceano.md) — 21–28 min
+- [O faroleiro da ilha das águas luminosas](06-o-mar-e-suas-maravilhas/03-o-faroleiro-da-ilha-das-aguas-luminosas.md) — 23–31 min
+- [A viagem no submarino de vidro](06-o-mar-e-suas-maravilhas/04-a-viagem-no-submarino-de-vidro.md) — 21–27 min
+- [O arquipélago das baleias cantoras](06-o-mar-e-suas-maravilhas/05-o-arquipelago-das-baleias-cantoras.md) — 24–32 min
 
 ## Como ler
 
