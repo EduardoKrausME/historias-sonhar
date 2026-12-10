@@ -346,4 +346,4 @@ A viagem havia terminado. O lago, as árvores e as estrelas tinham encontrado se
 
 ---
 
-[← História anterior](04-o-guardiao-da-floresta-das-arvores-gigantes.md) · [Índice da coleção](README.md) · [Voltar à biblioteca →](../README.md)
+[← História anterior](04-o-guardiao-da-floresta-das-arvores-gigantes.md) · [Índice da coleção](README.md) · [Próxima coleção →](../04-estrelas-e-outros-mundos/README.md) · [Biblioteca](../README.md)

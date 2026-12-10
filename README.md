@@ -11,7 +11,7 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 | 01 | [Viagens impossíveis](01-viagens-impossiveis/README.md) | 3 contos disponíveis |
 | 02 | [Vilarejos encantados](02-vilarejos-encantados/README.md) | 5 contos disponíveis |
 | 03 | [Natureza e pequenos refúgios](03-natureza-e-pequenos-refugios/README.md) | 5 contos disponíveis |
-| 04 | Estrelas e outros mundos | Planejado |
+| 04 | [Estrelas e outros mundos](04-estrelas-e-outros-mundos/README.md) | 5 contos disponíveis |
 | 05 | Mistérios sem medo | Planejado |
 | 06 | O mar e suas maravilhas | Planejado |
 | 07 | Oficinas de coisas extraordinárias | Planejado |
@@ -34,6 +34,12 @@ As histórias são independentes, escritas para leitores adultos e podem ser lid
 - [A pequena casa no meio das lavandas](03-natureza-e-pequenos-refugios/03-a-pequena-casa-no-meio-das-lavandas.md) — 24–32 min
 - [O guardião da floresta das árvores gigantes](03-natureza-e-pequenos-refugios/04-o-guardiao-da-floresta-das-arvores-gigantes.md) — 22–29 min
 - [O lago onde as estrelas vinham descansar](03-natureza-e-pequenos-refugios/05-o-lago-onde-as-estrelas-vinham-descansar.md) — 24–31 min
+
+- [O hotel na superfície da Lua](04-estrelas-e-outros-mundos/01-o-hotel-na-superficie-da-lua.md) — 22–29 min
+- [A cidade construída sobre os anéis de Saturno](04-estrelas-e-outros-mundos/02-a-cidade-construida-sobre-os-aneis-de-saturno.md) — 22–30 min
+- [O viajante que colecionava pequenos planetas](04-estrelas-e-outros-mundos/03-o-viajante-que-colecionava-pequenos-planetas.md) — 23–30 min
+- [O jardim das constelações esquecidas](04-estrelas-e-outros-mundos/04-o-jardim-das-constelacoes-esquecidas.md) — 23–30 min
+- [O último trem para a Via Láctea](04-estrelas-e-outros-mundos/05-o-ultimo-trem-para-a-via-lactea.md) — 23–31 min
 
 ## Como ler
 

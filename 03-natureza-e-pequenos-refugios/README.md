@@ -9,3 +9,5 @@ Cinco contos independentes para visitar vales, jardins, campos floridos, florest
 5. [O lago onde as estrelas vinham descansar](05-o-lago-onde-as-estrelas-vinham-descansar.md) — 24–31 min. Um ilustrador encontra uma hospedaria para pequenas estrelas viajantes.
 
 [← Coleção anterior](../02-vilarejos-encantados/README.md) · [Começar a leitura →](01-a-cabana-no-vale-das-cachoeiras.md) · [Biblioteca](../README.md)
+
+[Próxima coleção — Estrelas e outros mundos →](../04-estrelas-e-outros-mundos/README.md)
