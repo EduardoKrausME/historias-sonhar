@@ -2,7 +2,7 @@
 
 *Uma administradora recebe viajantes que se reencontram numa estação encantada e acaba reservando uma tarde para uma amizade de sua própria juventude.*
 
-Leitura estimada: 21–27 min (3201 palavras, incluindo subtítulos).
+Leitura estimada: 22–29 min (3389 palavras, incluindo subtítulos).
 
 ---
 
@@ -419,6 +419,26 @@ Não precisavam responder a todas as perguntas. Algumas poderiam permanecer dent
 Quando Amélia voltou ao trabalho, Clara percebeu que sua amiga havia encontrado um assunto com uma pessoa que acabara de conhecer.
 
 Aquela estação também era um lugar para encontros que aconteciam pela primeira vez.
+
+Naquela mesma tarde, Lúcia encontrou uma fotografia da antiga plataforma dentro do caderno. A imagem mostrava uma fileira de bancos e uma placa com o nome da estação. Na margem, as duas haviam escrito uma lista de nomes inventados para possíveis destinos.
+
+Clara reconheceu imediatamente a própria letra.
+
+— Eu queria construir uma estação chamada Vila das Amoras.
+
+— E eu queria que todos os passageiros recebessem uma história na chegada.
+
+Lúcia retirou da bolsa um pequeno livro que havia escrito para seus alunos. Ofereceu-o à amiga, explicando que algumas das paisagens tinham sido inspiradas nos mapas desenhados pelas duas durante a juventude.
+
+Clara abriu o livro e encontrou uma ilustração de uma estrada entre árvores. Não era exatamente a estrada que haviam desenhado, mas reconheceu o pequeno banco colocado perto de uma curva.
+
+— Então nossos mapas também acabaram viajando.
+
+Lúcia sorriu.
+
+Combinaram deixar um exemplar na estação, disponível para os visitantes que desejassem ler enquanto aguardavam seus trens. Clara escolheu uma prateleira próxima à varanda, onde a luz alcançava as capas durante boa parte da tarde.
+
+Depois voltou à mesa, sem procurar outra coisa para organizar.
 
 ## A sala das coisas compartilhadas
 
